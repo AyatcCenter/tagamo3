@@ -1,89 +1,154 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#edf5fb">
-<title>رواق مكين | رائد ختامي</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#145b70">
+<title>رواق مكين | رائد التجمع</title>
 <style>
-:root{--navy:#173e5c;--blue:#4f83a5;--sky:#e8f3fb;--mint:#8abbb5;--ink:#29465a;--muted:#8193a0;--line:#e4edf2;--white:#fff;--gold:#e7b967}
-*{box-sizing:border-box}body{margin:0;background:linear-gradient(120deg,#e7f2fb,#f4f7fc 58%,#edf5fb);font-family:"IBM Plex Sans Arabic",sans-serif;color:var(--ink);min-height:100vh}
-.wrap{width:min(960px,calc(100% - 30px));margin:28px auto 55px}
-.hero{background:linear-gradient(110deg,#f9fcff 0%,#edf5fb 100%);border:1px solid #dce8f1;border-radius:28px;min-height:150px;padding:24px 34px;display:flex;align-items:center;justify-content:space-between;gap:24px;box-shadow:0 12px 34px #315b7610}
-.brand{display:flex;align-items:center;gap:18px}.logo-crop{width:min(42vw,230px);height:110px;flex:none;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}.brand img{position:static;display:block;width:100%;height:100%;max-width:100%;transform:none;object-fit:contain;object-position:center;mask-image:none!important;-webkit-mask-image:none!important;border-radius:0}.eyebrow{font-size:13px;color:#6b9b9a;font-weight:600;margin:0 0 4px}.brand h1{font-size:34px;line-height:1.3;margin:0;color:var(--navy);font-weight:700}.sub{color:#82929c;margin:5px 0 0;font-size:15px}.tag{background:#edf5fa;color:#557c96;border-radius:30px;padding:7px 16px;font-size:13px;margin-top:14px;display:inline-block}
-.hero-note{color:#91a3ad;font-size:13px;max-width:210px;text-align:left}
-.panel{background:#fff;border:1px solid #edf1f4;border-radius:24px;padding:22px;margin-top:18px;box-shadow:0 10px 28px #244d6609}
-.field-label{font-size:14px;font-weight:600;color:#516a79;display:block;margin-bottom:9px}.name-row{display:flex;gap:12px;align-items:center}.name-row input{flex:1;min-width:0;border:1px solid #dce6ec;border-radius:15px;padding:15px 17px;font:inherit;color:var(--ink);outline:none;background:#fcfdfe}.name-row input:focus{border-color:#8db5c8;box-shadow:0 0 0 3px #8db5c822}.btn{border:0;border-radius:14px;background:var(--navy);color:white;padding:13px 22px;font:600 14px inherit;font-family:inherit;cursor:pointer}.btn:hover{background:#245b7c}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:17px}.stat{background:#f6fafc;border:1px solid #edf3f6;border-radius:16px;padding:13px 15px}.stat small{display:block;color:#91a0aa;font-size:12px}.stat strong{display:block;color:var(--navy);font-size:22px;margin-top:2px}
-.progress-head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:10px}.progress-head h2,.section-title{font-size:18px;color:var(--navy);margin:0;font-weight:700}.progress-track{height:9px;background:#edf3f6;border-radius:20px;overflow:hidden}.progress-fill{height:100%;width:0;background:linear-gradient(90deg,#8abbb5,#4f83a5);border-radius:20px;transition:width .3s}
-.path{position:relative;padding:15px 8px 3px;margin-top:10px}.path:before{content:"";position:absolute;right:31px;top:30px;bottom:30px;width:3px;border-radius:5px;background:linear-gradient(#a6c9ca,#e6edf1)}
-.station{position:relative;display:flex;align-items:center;gap:15px;margin:0 0 14px;min-height:68px}.node{z-index:1;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;flex:none;background:#edf4f8;border:4px solid #fff;box-shadow:0 0 0 1px #dce8ee;color:#8ca2af;font-size:18px}.station.open .node{background:#e2f2ef;box-shadow:0 0 0 2px #9bc7bf;color:#387c76}.station.done .node{background:#e4f1f7;box-shadow:0 0 0 2px #86b3c9;color:#315f7a}.station-card{flex:1;background:#fff;border:1px solid var(--line);border-radius:17px;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}.station-card b{font-size:14px;color:#536e7e}.station-card small{display:block;color:#9aa9b2;font-size:12px;margin-top:2px}.station-status{font-size:12px;color:#9aa9b2;white-space:nowrap}.station.open .station-status{color:#4c8a83;font-weight:600}
-.empty{text-align:center;padding:30px 15px;color:#91a2ac;font-size:14px}.footer{text-align:center;color:#9aabb4;font-size:12px;margin:20px 0}
-@media(max-width:600px){.wrap{margin:14px auto 35px}.hero{padding:18px 20px;border-radius:22px;min-height:126px}.brand{gap:12px}.logo-crop{width:clamp(110px,30vw,164px);height:76px}.brand h1{font-size:27px}.hero-note{display:none}.panel{padding:17px;border-radius:20px}.name-row{flex-direction:column;align-items:stretch}.name-row .btn{width:100%}.stats{gap:8px}.stat{padding:10px}.stat strong{font-size:19px}.station-card{padding:11px 12px}.station-status{font-size:11px}}
-</style>
-</head>
-<body>
-<main class="wrap">
-  <header class="hero">
-    <div class="brand">
-      <span class="logo-crop"><img src="https://raw.githubusercontent.com/AyatcCenter/tagamo3/main/photo_2026-12-06_20-08-39.jpg" alt="شعار رواق مكين" onerror="this.parentElement.style.display='none'"></span>
-      <div>
-        <p class="eyebrow">مسار التعلم والإنجاز</p>
-        <h1>رواق مكين</h1>
-        <p class="sub">رحلتك التعليمية تبدأ بخطوة</p>
-        <span class="tag" id="categoryTag">رائد ختامي</span>
-      </div>
-    </div>
-    <div class="hero-note">تعلّم، أجب، وتقدّم في مسارك<br>إنجازك محطة بعد محطة</div>
-  </header>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
+*{font-family:'IBM Plex Sans Arabic',sans-serif!important}
 
-  <section class="panel">
-    <label class="field-label" for="studentName">اسم الطالب</label>
-    <div class="name-row">
-      <input id="studentName" type="text" maxlength="60" placeholder="اكتب اسمك هنا" autocomplete="name">
-      <button class="btn" id="saveName">حفظ الاسم</button>
-    </div>
-    <div class="stats">
-      <div class="stat"><small>نقاطي</small><strong id="points">٠</strong></div>
-      <div class="stat"><small>الدروس المجتازة</small><strong id="passed">٠</strong></div>
-      <div class="stat"><small>التقدم في المسار</small><strong id="percent">٠٪</strong></div>
-    </div>
-  </section>
+:root{--navy:#15566d;--teal:#6ca7a4;--cream:#f6f3eb;--ink:#244653;--muted:#71858a;--line:#dce5df;--gold:#d4ad62}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#f7f4ec,#eaf1ed);color:var(--ink);font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+.wrap{max-width:760px;margin:auto;padding:18px 14px 40px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:4px 0 18px}
+.tag{font-size:12px;color:var(--navy);border:1px solid #b9d1cc;padding:8px 12px;border-radius:30px;background:#ffffff9c;font-weight:bold}
+.card{background:#fffdf9;border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 12px 32px #315c6810;margin:14px 0}
+h1,h2,h3,p{margin-top:0}h1{color:var(--navy);font-size:28px;margin-bottom:8px}h2{color:var(--navy);font-size:21px}
+.sub{color:var(--muted);line-height:1.8}.eyebrow{color:var(--teal);font-size:13px;font-weight:bold;letter-spacing:.2px}
+input{width:100%;padding:15px;border:1px solid var(--line);border-radius:13px;font:inherit;background:white;margin:8px 0 14px}
+button{font:inherit;cursor:pointer;border:0;border-radius:13px;padding:14px 18px;background:var(--navy);color:white;font-weight:bold}
+button.secondary{background:#e8f0ed;color:var(--navy)}button:disabled{opacity:.45;cursor:not-allowed}.full{width:100%}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.space{justify-content:space-between}
+.lessonNo{background:#edf4f1;color:var(--navy);padding:6px 10px;border-radius:9px;font-size:12px;font-weight:bold}
+.progress{height:8px;background:#e8eeeb;border-radius:20px;overflow:hidden;margin:12px 0}.progress span{display:block;height:100%;background:var(--teal);width:0;transition:.2s}
+.question{font-size:20px;line-height:1.8;color:#1d4859;margin:14px 0 20px}
+.answers{display:grid;gap:10px}.answer{padding:14px;border:1px solid var(--line);border-radius:13px;background:white;text-align:right;color:var(--ink);font-weight:normal;line-height:1.6}
+.answer.selected{border:2px solid var(--teal);background:#eef6f3}.answer.correct{border:2px solid #4d9b73;background:#edf8f0}.answer.wrong{border:2px solid #c77b73;background:#fff1ef}
+.small{font-size:12px;color:var(--muted)}.hidden{display:none!important}.score{font-size:48px;color:var(--navy);font-weight:bold;text-align:center}
+.resultIcon{font-size:42px;text-align:center}.scratchWrap{position:relative;max-width:390px;margin:14px auto;border-radius:18px;overflow:hidden;touch-action:none;background:linear-gradient(135deg,#e9d9b2,#f7edcf);border:2px solid #d4bd86}
+.prize{min-height:150px;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#604c25;font-weight:bold;font-size:22px;line-height:1.7}
+#scratch{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.note{font-size:13px;color:var(--muted);line-height:1.8}.path{display:grid;gap:9px;margin-top:16px}.pathItem{display:flex;align-items:center;gap:12px;padding:13px;border:1px solid var(--line);border-radius:14px;background:#fff}.pathItem .num{width:34px;height:34px;flex:none;border-radius:50%;display:grid;place-items:center;background:#eaf2ef;color:var(--navy);font-weight:bold}.pathItem.locked{opacity:.48;background:#f4f4f0}.pathItem.current{border:2px solid var(--teal);background:#f0f7f3}.pathItem button{margin-right:auto;padding:9px 13px;font-size:13px}.pathItem .meta{font-size:11px;color:var(--muted);margin-top:4px}
+.footer{text-align:center;color:#829398;font-size:11px;margin-top:24px}
+@media(max-width:520px){.card{padding:18px;border-radius:18px}h1{font-size:24px}}
 
-  <section class="panel">
-    <div class="progress-head"><h2>مساري التعليمي</h2><span id="progressText" style="font-size:12px;color:#91a2ac">بانتظار إضافة الدروس</span></div>
-    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
-    <div class="path" id="path">
-      <div class="empty">سيظهر مسارك هنا بعد إضافة دروس المقرر<br>سنرتب المحطات وفق التقويم الدراسي ابتداءً من الأسبوع العاشر</div>
-    </div>
-  </section>
-  <p class="footer">رواق مكين · رحلة علم وإنجاز</p>
+/* Riwaq Makeen welcome identity */
+body{background:linear-gradient(115deg,#e9f3fa 0%,#f3f5fb 100%)!important}
+.hero-card{max-width:956px;min-height:150px;margin:24px auto 16px;padding:24px 34px;background:linear-gradient(110deg,#f9fcff 0%,#edf5fb 100%);border:1px solid #dce8f1;border-radius:28px;box-shadow:0 12px 34px #315b7610;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;justify-content:space-between;gap:24px;color:#244653;direction:ltr}
+.hero-copy{grid-column:2;grid-row:1;display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:12px;text-align:right;flex:none;direction:rtl}
+
+
+
+.hero-message{grid-column:1;grid-row:1;direction:rtl;text-align:right;justify-self:stretch;font-size:clamp(20px,3.2vw,30px);line-height:1.6;font-weight:800;letter-spacing:0;color:#315f76;padding-inline:10px}
+.hero-level{display:inline-block;background:#e5f0f7;color:#416c88;border-radius:24px;padding:7px 14px;font-size:13px;font-weight:700}
+.hero-logo{display:block;width:min(42vw,230px);height:auto;max-height:110px;object-fit:contain;flex:none;align-self:flex-end}
+.student-card{max-width:956px;margin:0 auto 22px;padding:20px 24px;background:#fff;border:1px solid #e1e8ee;border-radius:22px;box-shadow:0 10px 28px #315b760d}
+.student-grid{display:grid;grid-template-columns:minmax(0,1fr) 165px;gap:18px;align-items:end}
+.student-card label{display:block;font-size:14px;font-weight:700;color:#355a70;margin:0 0 8px}
+.student-card input{width:100%;padding:14px 16px;border:1px solid #d7e1e8;border-radius:14px;background:#fbfdff;font:inherit;text-align:right;outline:none}
+.student-card input:focus{border-color:#8db9c4;box-shadow:0 0 0 3px #8db9c422}
+.student-progress{font-size:12px;color:#7c8d97;text-align:center}
+.student-progress .progress{height:7px;background:#e9eef3;border-radius:20px;overflow:hidden;margin:8px 0 0}
+.student-progress .progress span{display:block;height:100%;background:#83b7b4;width:0}
+@media(max-width:620px){
+.hero-card{margin:14px 12px;padding:18px 20px;min-height:126px;border-radius:22px;grid-template-columns:minmax(0,1fr) auto;gap:10px}
+.hero-message{font-size:clamp(16px,4vw,21px);padding:0 4px}
+.hero-copy{gap:9px}
+.hero-logo{width:clamp(110px,30vw,164px);max-height:76px}
+.hero-level{font-size:12px;padding:7px 10px}
+.student-card{margin-left:12px;margin-right:12px}
+.student-grid{grid-template-columns:1fr;gap:12px}
+.student-progress{display:flex;align-items:center;gap:12px;text-align:right}
+.student-progress .progress{flex:1;margin:0}
+}
+
+:root,body,body *{font-family:'IBM Plex Sans Arabic',sans-serif!important}
+
+.timer-box{display:flex!important;visibility:visible!important;position:sticky;top:8px;z-index:5;box-shadow:0 3px 12px #315f7612}
+.points-board{display:flex!important;visibility:visible!important;min-height:54px}
+</style></head>
+<body><main class="wrap">
+<header class="hero-card"><div class="hero-message">رحلة الاستدراك والمراجعة</div><div class="hero-copy"><img class="hero-logo" src="photo_2026-12-06_20-08-39.jpg" alt="شعار رواق مكين"><span class="hero-level">رائد التجمع</span></div></header>
+<section id="welcome" class="student-card">
+<div class="student-grid"><div><label for="student">اسم الطالب</label><input id="student" maxlength="70" placeholder="اكتب اسمك هنا"><button class="full" id="start" style="margin-top:12px">ابدأ الرحلة</button></div><div class="student-progress"><span>تقدمك في المسار</span><div class="progress"><span></span></div></div></div>
+</section>
+
+<section id="home" class="hidden">
+<section class="points-board" style="max-width:956px;margin:0 auto 18px;padding:14px 22px;background:#fff;border:1px solid #dce8ee;border-radius:18px;display:flex;justify-content:space-between;align-items:center;color:#315f76;font-weight:700"><span>لوحة نقاطك</span><strong><span id="totalPointsDisplay">0</span> نقطة</strong></section>
+<div class="card"><div class="eyebrow">مسارك الحالي</div><h2 id="hello">أهلًا!</h2><p class="sub">اختر الدرس المتاح وابدأ الاختبار بعد مراجعته من كتابك.</p>
+<div class="progress"><span id="homeProgress"></span></div><div class="row space"><span class="small">تقدمك في الاستدراك</span><span class="lessonNo">محطاتك التعليمية</span></div></div>
+<div class="card"><div class="row space"><h2 style="margin:0">طريق الاستدراك</h2><span class="lessonNo">من الأسبوع العاشر فصاعدًا</span></div>
+<p class="sub">اجتز كل محطة لتحرير المحطة التالية. أُدرجت هنا الدروس المشتركة بين التقويم والكتاب فقط.</p>
+<div id="lessonPath" class="path"></div><p class="small" id="doneNote"></p></div>
+</section>
+<section id="quiz" class="card hidden">
+<div class="row space"><span class="lessonNo">خاص بمرحلة رائد</span><span class="small" id="counter">السؤال 1 من 10</span></div>
+<h2 id="quizTitle">التوحيد وآثاره على الفرد</h2><div class="timer-box" style="display:flex;justify-content:space-between;align-items:center;background:#edf5f7;border:1px solid #d8e8eb;border-radius:12px;padding:10px 14px;margin:12px 0;color:#24586a;font-weight:700"><span>الوقت المستغرق</span><span id="quizTimer" dir="ltr">00:00</span></div><div class="progress"><span id="quizProgress"></span></div>
+<div class="question" id="question"></div><div class="answers" id="answers"></div>
+<div class="row space" style="margin-top:18px"><span class="small" id="feedback">اختر إجابة واحدة.</span><button id="next" disabled>التالي</button></div>
+</section>
+<section id="result" class="card hidden">
+<div class="resultIcon" id="resultIcon">🌟</div><h2 id="resultTitle" style="text-align:center"></h2><div class="score" id="score"></div><p class="sub" id="resultText" style="text-align:center"></p>
+<div id="passArea" class="hidden"><h3 style="text-align:center;color:var(--navy)">بطاقة مكافأتك 🎁</h3><p class="note" style="text-align:center">اسحب بإصبعك أو حرّك المؤشر على البطاقة لاكتشاف هديتك.</p>
+<div class="prize" id="prize" style="margin:14px auto;max-width:390px;border:2px solid #d4bd86;border-radius:18px;background:linear-gradient(135deg,#e9d9b2,#f7edcf)"></div>
+<button class="full" id="share">شارك على مجموعتك على تليجرام</button>
+<p class="small" style="text-align:center">ستُفتح رسالة جاهزة، ويمكنك اختيار المجموعة وإرسالها بنفسك.</p></div>
+<div id="retryArea" class="hidden"><button class="full" id="retry">أعد المحاولة</button></div>
+<button class="secondary full" style="margin-top:12px" id="backHome">العودة للرئيسية</button>
+</section>
+<footer class="footer">مكين • جيل قوي أمين — رحلة المراجعة</footer>
 </main>
 <script>
-const KEY="riwaq-makeen-student-v1";
-const state=JSON.parse(localStorage.getItem(KEY)||'{"name":"","points":0,"passed":[]}');
+const lessons = [{"no":1,"week":"الأسبوع العاشر","title":"فاعلية العفة (02) – الرجولة بين الغيرة والمروءة","subject":"أخلاقي","questions":[{"q":"ما علامات البلوغ المذكورة؟","a":["نزول المني وإنبات شعر العانة وإتمام 15 سنة هجرية","زيادة الطول فقط","تغير الصوت فقط"],"c":0,"page":30,"why":"تتحقق صفة البلوغ بوجود علامة واحدة من العلامات الثلاث."},{"q":"ماذا يعني الانتقال إلى مرحلة التكليف؟","a":["انتهاء المسؤولية","المسؤولية عن الأفعال أمام الله","الاستغناء عن النصح"],"c":1,"page":30,"why":"يصبح الشاب مسؤولًا عن أفعاله أمام الله تعالى."},{"q":"ما معنى التكامل بين الذكر والأنثى؟","a":["التنافس","أن يؤدي كل منهما دوره بحكمة وتكامل","قيام أحدهما بكل الأدوار"],"c":1,"page":31,"why":"خلق الله الذكر والأنثى لحكمة وتكامل، ولكل منهما دوره."},{"q":"بم يكون التفاضل عند الله؟","a":["القوة الجسدية","المال","التقوى والعمل الصالح"],"c":2,"page":31,"why":"التفاضل عند الله بالتقوى والعمل الصالح."},{"q":"ما الغيرة الشرعية؟","a":["حراسة القلب لحماية الدين والأهل برفق وإنصاف","مراقبة الناس وسوء الظن","التشدد بلا سبب"],"c":0,"page":32,"why":"الغيرة الشرعية برفق وإنصاف، لا بسوء الظن بلا سبب."},{"q":"أيها من ضوابط التعامل مع غير المحارم؟","a":["الخلوة والمصافحة","أدب الحديث وعدم الخضوع بالقول","المزاح وإطالة الحديث"],"c":1,"page":32,"why":"من الضوابط عدم الخلوة والمصافحة، وأدب الحديث، وغض البصر."},{"q":"ما صفة لباس الرجل المسلم؟","a":["شفاف","ضيق يحدد العورة","ساتر غير شفاف ولا ضيق"],"c":2,"page":33,"why":"يشترط أن يستر العورة وألا يكون شفافًا أو ضيقًا."},{"q":"متى يستأذن غير البالغ داخل البيت؟","a":["قبل الفجر والظهيرة وبعد العشاء","وقت النوم فقط","لا يستأذن"],"c":0,"page":34,"why":"هذه هي الأوقات الثلاثة المذكورة لغير البالغ."},{"q":"متى يستأذن البالغ؟","a":["في كل الأوقات","بعد العشاء فقط","لا يستأذن"],"c":0,"page":34,"why":"البالغ يستأذن في كل الأوقات، والباب مفتوحًا كان أو مغلقًا."},{"q":"وجد شاب باب غرفة أخته مفتوحًا بعد العشاء، ماذا يفعل؟","a":["يدخل مباشرة","يستأذن ويحفظ خصوصيتها","ينادي بصوت مرتفع"],"c":1,"page":35,"why":"الموقف من تطبيقات الدرس: يستأذن قبل الدخول ويحفظ الخصوصية."}]},{"no":2,"week":"الأسبوع الحادي عشر","title":"فاعلية العفة (03) – أحفظ لساني وأحمي سمعي وبصري","subject":"أخلاقي","questions":[{"q":"ما آفات اللسان المذكورة؟","a":["الصدق والنصيحة","الكذب والسخرية والسب والغيبة والنميمة","الصمت فقط"],"c":1,"page":37,"why":"من آفات اللسان الكذب والسخرية والسب والشتم والغيبة والنميمة."},{"q":"كيف ننقي اللسان والسمع؟","a":["التفكير قبل القول والكلمة الطيبة والذكر","الحديث بلا تفكير","مجالسة كل أحد"],"c":0,"page":37,"why":"من الوسائل التفكير الواعي، والذكر والكلمة الطيبة، ومحاسبة النفس."},{"q":"ما أثر اختيار الصاحب الصالح؟","a":["يجر إلى الكلام السيئ","يحمي القلب من الكلام السيئ والنظر المحرم","لا أثر له"],"c":1,"page":38,"why":"الصاحب والبيئة الصالحة يحميان القلب من الانجرار للسيئ."},{"q":"ما صفة الجليس الصالح؟","a":["يذكر بالله ويشجع على الخير","يجر إلى الغيبة","يزين السلوك السيئ"],"c":0,"page":38,"why":"هذا وصف الجليس الصالح كما ورد في الكتاب."},{"q":"ماذا نفعل بعد النظرة الأولى؟","a":["نتبعها بنظرة أخرى","لا نتبع النظرة النظرة","نستمر إن لم يلاحظنا أحد"],"c":1,"page":39,"why":"ورد: «لا تتبع النظرة النظرة، فإن لك الأولى وليست لك الآخرة»."},{"q":"ما أثر غض البصر؟","a":["يحمي القلب ويزكي النفس","يزيد الأذى","لا أثر له"],"c":0,"page":39,"why":"العين نافذة القلب وغض البصر يحمي القلب ويزكي النفس."},{"q":"ما مثال أدوات الحجب والضبط الرقمي؟","a":["Google Family Link","تطبيق مشاركة الصور","محادثات الغرباء"],"c":0,"page":40,"why":"ذكر الكتاب Google Family Link وأدوات أخرى للحجب والضبط."},{"q":"ما التصرف الصحيح عند الإساءة الرقمية؟","a":["مشاركة بيانات أكثر","حفظ الأدلة وحجب المسيء وإبلاغ الأهل","مواصلة المحادثة سرًا"],"c":1,"page":40,"why":"الوقاية تشمل عدم إرسال البيانات وحفظ الأدلة وحجب المسيء وإبلاغ الأهل."},{"q":"لماذا استمرار النظر بعد النظرة الفجائية خطأ؟","a":["لأنه تمادٍ بحجة الفضول","لأنه من حق الطريق","لأنه يحفظ الخصوصية"],"c":0,"page":39,"why":"ذكر الكتاب أن الاستمرار في النظر بعد الفجأة خطأ شائع."},{"q":"ما حق الطريق الوارد في الدرس؟","a":["رفع الصوت","غض البصر","الانشغال بالهاتف"],"c":1,"page":39,"why":"من حق الطريق الذي أورده الحديث غض البصر."}]},{"no":3,"week":"الأسبوع الثاني عشر","title":"فاعلية العفة (04) – آداب النوم والاستيقاظ","subject":"أخلاقي","questions":[{"q":"كيف وصف الدرس النوم؟","a":["غفلة لا فائدة منها","سكينة وحفظ لكرامة الجسد وخصوصيته","عادة بلا آداب"],"c":1,"page":42,"why":"النوم سكينة وحفظ لكرامة الجسد وخصوصيته."},{"q":"أيها من آداب النوم؟","a":["إغلاق الأبواب وإطفاء المصابيح والتسمية والوضوء","ترك الأبواب مفتوحة","النوم دون استعداد"],"c":0,"page":43,"why":"من الآداب إغلاق الأبواب وإطفاء المصابيح والتسمية والوضوء ونفض الفراش."},{"q":"على أي شق يضطجع المسلم؟","a":["الأيسر","الأيمن","على البطن"],"c":1,"page":43,"why":"أرشد الحديث إلى الاضطجاع على الشق الأيمن."},{"q":"لماذا يفرق بين الأولاد والبنات في المضاجع؟","a":["للتنافس","حفظًا للحياء والخصوصية","لزيادة اللعب"],"c":1,"page":43,"why":"التفريق في المضاجع لصون الحياء والخصوصية."},{"q":"كيف وصف الكتاب الجسد؟","a":["أمانة من الله","ملك بلا حدود","أمر لا يحتاج رعاية"],"c":0,"page":44,"why":"الجسد أمانة من الله، وصونه يبدأ بمعرفة الحدود."},{"q":"ما اللمسة الآمنة كما وصفها الدرس؟","a":["ما يسبب الخوف","ما يكون برضا وحدود لائقة كالأهل","كل لمس من أي شخص"],"c":1,"page":44,"why":"الكتاب يميز بين اللمسة الآمنة وغير الآمنة بحسب الرضا والحدود والسياق."},{"q":"ما التصرف عند التعرض لتجاوز؟","a":["الصمت","رفض التجاوز بوضوح والابتعاد وطلب العون","مجاراة المتجاوز"],"c":1,"page":45,"why":"يوجه الكتاب إلى قول لا بوضوح والابتعاد وطلب العون من الوالدين أو موثوق."},{"q":"ما صور التحرش المذكورة؟","a":["جسدية فقط","لفظية فقط","جسدية ولفظية وبصرية وإلكترونية ومعنوية"],"c":2,"page":45,"why":"ذكر الكتاب هذه الصور المتعددة للتحرش."},{"q":"ما الإجراء الذي يحمي الخصوصية الرقمية؟","a":["إرسال الصور","عدم إرسال الصور والبيانات وحفظ الأدلة وحجب المسيء","قبول طلبات الغرباء"],"c":1,"page":45,"why":"هذه وسائل الوقاية الرقمية التي نص عليها الكتاب."},{"q":"ما الذي يعزز الأمان الأسري؟","a":["إبلاغ الوالدين بالمكان والرفقة ووقت العودة","إخفاء مكان الذهاب","الذهاب لأماكن مجهولة"],"c":0,"page":46,"why":"من وسائل الأمان إبلاغ الوالدين بالمكان والرفقة ووقت العودة."}]},{"no":4,"week":"الأسبوع الثالث عشر","title":"فاعلية العفة (05) – توجيهات لغرس العفة","subject":"مهاراتي","questions":[{"q":"ما أثر ضعف استحضار مراقبة الله؟","a":["الثبات على الحق","يفتح باب الانجراف وراء الشهوات في الخلوات","زيادة الطمأنينة"],"c":1,"page":49,"why":"ضعف استحضار نظر الله يفتح باب الانجراف وراء الشهوات في الخلوات."},{"q":"ماذا يستحضر المؤمن في خلوته؟","a":["أن الله لا يراه","أن الله السميع البصير يرى ويسمع كل شيء","أن الخلوة ترفع المسؤولية"],"c":1,"page":49,"why":"يوقن المؤمن أن الله يرى ويسمع كل شيء."},{"q":"ماذا نتعلم من قصة الغلام الذي رفض أكل العنب؟","a":["مراقبة الله تمنع الحرام ولو غاب الناس","المهم ألا يراك الناس","المكافأة أهم من الأمانة"],"c":0,"page":49,"why":"رفض الغلام أكل العنب لاستحضاره مراقبة الله."},{"q":"ما صفة الصديق الصالح؟","a":["يدلك على الخير وينصحك ويحفظ عرضك ويعينك على الطاعة","يزين المعصية","يجرك للفتن"],"c":0,"page":50,"why":"هذه صفات حامل المسك، الصديق الصالح."},{"q":"ما أثر صديق السوء؟","a":["يشجع على الطاعة","يزين المعصية ويجر إلى أماكن الفتن","يحفظ من الفتن"],"c":1,"page":50,"why":"صديق السوء يزين المعصية ويجر إلى أماكن الفتن."},{"q":"لماذا نبتعد عن أماكن الفتنة؟","a":["لأنها قد تضعف الحياء وتعرض الإنسان للفتنة","لأنها تمنع التعلم","لأنها تضيع المواصلات"],"c":0,"page":50,"why":"الابتعاد عن أماكن الفتنة ومواقعها الرقمية أسلم."},{"q":"بم وصف الحديث الصحة والفراغ؟","a":["نعمتان مغبون فيهما كثير من الناس","أمران بلا قيمة","نعمتان لا تحتاجان حفظًا"],"c":0,"page":51,"why":"هذا نص الحديث الذي أورده الدرس."},{"q":"كيف نستثمر الفراغ؟","a":["بما لا ينفع","بالقراءة والهوايات النافعة","بتأجيل الأعمال"],"c":1,"page":51,"why":"القراءة والهوايات النافعة تبني حصانة سلوكية."},{"q":"ما أثر الصلاة المذكور؟","a":["تنهى عن الفحشاء والمنكر","لا علاقة لها بالسلوك","تزيد الانشغال بالفتن"],"c":0,"page":51,"why":"استشهد الدرس بقوله تعالى: «إن الصلاة تنهى عن الفحشاء والمنكر»."},{"q":"عند موقف غامض في المدرسة، إلى من يرجع الطالب؟","a":["إلى الغرباء","إلى مصدر الأمان الأول في الأسرة مع حفظ الخصوصية","لا يخبر أحدًا"],"c":1,"page":51,"why":"يشير الدرس إلى الحصن الأسري ومصدر الأمان الأول."}]},{"no":5,"week":"الأسبوع الخامس عشر","title":"الحرية في الإسلام – المفهوم والمجالات والضوابط","subject":"أخلاقي","questions":[{"q":"ما تعريف الحرية في الإسلام؟","a":["التصرف ضمن حدود الشرع والعدل والنظام","التصرف بلا حدود","فعل ما يريد دون مسؤولية"],"c":0,"page":54,"why":"الحرية حق في التصرف ضمن حدود الشرع والعدل والنظام، وهي مقرونة بالمسؤولية."},{"q":"بم قرن الإسلام الحرية؟","a":["باللامبالاة","بالمسؤولية","بالفوضى"],"c":1,"page":54,"why":"الحرية مقرونة بالمسؤولية."},{"q":"ما أثر العبودية لله؟","a":["تحرر الإنسان من ضغوط الخلق والشهوات","تجعله تابعًا لهواه","تعفيه من المسؤولية"],"c":0,"page":54,"why":"الخضوع للخالق يحرر الإنسان من ضغوط الخلق والشهوات والترددات."},{"q":"ما المجال الذي يحرم فيه الإكراه؟","a":["حرية الاعتقاد والشعائر","حرية الاعتداء","حرية الإضرار"],"c":0,"page":55,"why":"الإسلام يقوم على البرهان والقناعة اليقينية ويحرم الإكراه في الدين."},{"q":"ماذا يبرز مثال العهدة العمرية؟","a":["حماية أمان أهل القدس وأنفسهم وأموالهم وكنائسهم","إجبارهم على تغيير دينهم","منعهم من الأمان"],"c":0,"page":55,"why":"كفل العهد العمرية أمان أهل القدس وأنفسهم وأموالهم وكنائسهم."},{"q":"ما المقصود بحرية التفكير والبحث العلمي؟","a":["تحرير العقل من الخرافة والتقليد الأعمى والتأمل والاكتشاف","منع السؤال","قبول كل معلومة بلا بحث"],"c":0,"page":55,"why":"يحرر الإسلام العقل من الخرافة ويدعو إلى التأمل والاكتشاف."},{"q":"ما مثال حرية التعبير والمشورة؟","a":["مشورة الحباب بن المنذر في بدر","منع إبداء الرأي","رفض الاستماع للصغير"],"c":0,"page":56,"why":"أشار الحباب بن المنذر بتغيير موقع الجيش في بدر فنزل النبي ﷺ عند رأيه."},{"q":"أيها من ضوابط الحرية؟","a":["الالتزام بمبادئ الشريعة","إهدار حقوق الآخرين","مخالفة الأنظمة"],"c":0,"page":57,"why":"من الضوابط الالتزام بالشريعة والأنظمة والعادات السليمة وصيانة حقوق الآخرين."},{"q":"لماذا تلتزم الحرية بالأنظمة والقوانين؟","a":["لأن الحرية لا تعني الفوضى","لأن الإنسان بلا حقوق","لمنع كل اجتهاد"],"c":0,"page":57,"why":"الالتزام بالأنظمة والقوانين المرعية في المعروف من ضوابط الحرية."},{"q":"ماذا يوضح مثال السفينة؟","a":["تصرف الفرد قد يؤثر في الجميع والمسؤولية مشتركة","الفرد لا يؤثر في الآخرين","سلامة المجتمع لا تتعلق بأفراده"],"c":0,"page":57,"why":"مثال السفينة يوضح أن ترك الضرر يحفظ الجميع."}]}];
+routeLessons=[
+[1,"فاعلية العفة (02) – الرجولة بين الغيرة والمروءة","أخلاقي"],
+[2,"فاعلية العفة (03) – أحفظ لساني وأحمي سمعي وبصري","أخلاقي"],
+[3,"فاعلية العفة (04) – آداب النوم والاستيقاظ","أخلاقي"],
+[4,"فاعلية العفة (05) – توجيهات لغرس العفة","مهاراتي"],
+[5,"الحرية في الإسلام – المفهوم والمجالات والضوابط","أخلاقي"]
+];
+let activeLesson=17;
+let questions=lessons[0].questions;
+const prizes=[
+"شيكولاتة من ماما 🍫","ساندوتش تحبه من ماما 🥪","قطعة كيك من ماما 🍰","آيس كريم من ماما 🍦","فشار مخصوص من ماما 🍿","ماما تحكي لك حكاية 📖",
+"10 جنيه من بابا 🎁","آيس كريم من بابا 🍦","حاجة حلوة من السوبر ماركت من بابا 🍬","بابا يلعب معك 15 دقيقة ⚽","مشوار ربع ساعة مع بابا 🚶","بابا يقول لك 3 حاجات حلوة بيحبها فيك 💚",
+"قوم احضن ماما وقول لها كلمة حلوة 🤗","بكرة طلبات البيت عليك، ساعد ماما في اللي تحتاجه 🏡","اختار مكان قعدة العيلة 🛋️","حضّر مفاجأة صغيرة لبابا أو ماما 🎁","ساعد أخوك أو أختك في حاجة محتاجينها 🤝","رتّب مكانك بنفسك وخلي ماما تشوف إنجازك ✨","اعمل مشروب تحبه وشاركه مع حد من البيت 🥤","اختار لعبة تلعبها مع إخواتك 🎲","اسأل بابا أو ماما: أقدر أساعدكم في إيه النهارده؟ 💚",
+"نصف ساعة زيادة في نشاطك المفضل بموافقة الأهل ⏰","اختار إفطار بكرة 🍳","اختار الحلوى في المشوار القادم 🍮","دعوة حلوة من ماما 🤲","حضن من ماما وبابا 🤗","شهادة بطل مكين 🏆","مكالمة مع شخص تحبه 📞","بابا يحكي لك موقفًا مضحكًا أو حكاية 😄"
+];
+let name="",idx=0,score=0,chosen=null,prize="",revealed=false,quizStartedAt=0,quizTimerInterval=null,elapsedSeconds=0,earnedPoints=0,speedBonus=0,totalPoints=0;
 const $=id=>document.getElementById(id);
-$("studentName").value=state.name||"";
-function digits(n){return String(n).replace(/\d/g,d=>"٠١٢٣٤٥٦٧٨٩"[+d])}
-function render(){
-  $("points").textContent=digits(state.points||0);
-  $("passed").textContent=digits((state.passed||[]).length);
-  $("percent").textContent="٠٪";
-  $("progressText").textContent="بانتظار إضافة الدروس";
-  $("progressFill").style.width="0%";
+function show(id){["welcome","home","quiz","result"].forEach(x=>$(x).classList.toggle("hidden",x!==id))}
+function load(){try{return JSON.parse(localStorage.getItem("tagamo3Raed")||"{}")}catch(e){return {}}}
+function save(data){localStorage.setItem("tagamo3Raed",JSON.stringify(data))}
+function enter(){name=$("student").value.trim();if(!name){$("student").focus();return}save({...load(),name});updatePointsBoard();$("hello").textContent="أهلًا يا "+name+"!";show("home")}
+$("start").onclick=enter;
+$("student").addEventListener("keydown",e=>{if(e.key==="Enter")enter()});
+function startLesson(no){const l=lessons.find(x=>x&&Number(x.no)===Number(no));if(!l){console.error("Lesson not found:",no);return;}activeLesson=no;questions=l.questions;idx=0;score=0;quizStartedAt=Date.now();elapsedSeconds=0;clearInterval(quizTimerInterval);updateQuizTimer();quizTimerInterval=setInterval(updateQuizTimer,1000);$("quizTitle").textContent=l.title;renderQ();show("quiz")}
+function updatePointsBoard(){const v=Number(localStorage.getItem("tagamo3Points:"+name))||0;const el=$("totalPointsDisplay");if(el)el.textContent=v;}
+function updateQuizTimer(){if(!quizStartedAt)return;elapsedSeconds=Math.floor((Date.now()-quizStartedAt)/1000);const m=String(Math.floor(elapsedSeconds/60)).padStart(2,"0"),sec=String(elapsedSeconds%60).padStart(2,"0");$("quizTimer").textContent=m+":"+sec;}
+function formatElapsed(sec){return sec<60?sec+" ثانية":Math.floor(sec/60)+" دقيقة"+(sec%60?" و"+(sec%60)+" ثانية":"")}
+function speedPoints(sec){return sec<=60?30:sec<=90?25:sec<=120?20:sec<=180?15:sec<=240?10:sec<=300?5:0}
+function renderQ(){chosen=null;$("next").disabled=true;$("feedback").textContent="اختر إجابة واحدة.";$("counter").textContent=`السؤال ${idx+1} من 10`;$("quizProgress").style.width=(idx*10)+"%";const q=questions[idx];$("question").textContent=q.q;$("answers").innerHTML="";q.a.forEach((v,i)=>{let b=document.createElement("button");b.className="answer";b.textContent=v;b.onclick=()=>{if(chosen!==null)return;chosen=i;let ok=i===q.c;if(ok)score++;[...$("answers").children].forEach((el,j)=>{if(j===q.c)el.classList.add("correct");else if(j===i)el.classList.add("wrong")});$("feedback").innerHTML=(ok?"<strong style='color:#34865a'>إجابة صحيحة، أحسنت!</strong>":"<strong style='color:#b45d52'>إجابة غير صحيحة.</strong> الإجابة الصحيحة موضحة باللون الأخضر.")+`<div style="margin-top:7px;line-height:1.8">معلومة: ${q.why||"راجع الفكرة الأساسية في الدرس."}</div><div style="margin-top:5px;color:#315f76;font-weight:700">راجع الكتاب ص ${q.page}</div>`;$("next").disabled=false};$("answers").appendChild(b)})}
+$("next").onclick=()=>{if(idx<9){idx++;renderQ()}else finish()};
+function finish(){clearInterval(quizTimerInterval);updateQuizTimer();let passed=score>=5;speedBonus=speedPoints(elapsedSeconds);earnedPoints=score*10+speedBonus;const pointsKey="tagamo3Points:"+name;totalPoints=(Number(localStorage.getItem(pointsKey))||0)+earnedPoints;localStorage.setItem(pointsKey,String(totalPoints));updatePointsBoard();let d=load();d.totalPoints=totalPoints;d.name=name;d.lastScore=score;d.completed=d.completed||[];if(passed&&!d.completed.includes(activeLesson))d.completed.push(activeLesson);save(d);$("score").textContent=score+"/10";$("resultIcon").textContent=passed?"🏆":"💪";$("resultTitle").textContent=passed?"أحسنت يا بطل! اجتزت الاختبار":"لسه قدامك فرصة يا بطل";$("resultText").textContent=(passed?"اجتزت اختبار "+lessons.find(x=>x.no===activeLesson).title+" بنجاح. اكشف هديتك! ":"تحتاج إلى 5 إجابات صحيحة على الأقل للنجاح. راجع الدرس ثم أعد المحاولة. ")+"\nالوقت: "+formatElapsed(elapsedSeconds)+" | نقاط الإجابات: "+(score*10)+" | مكافأة السرعة: "+speedBonus+" | نقاط هذا الاختبار: "+earnedPoints+" | مجموع نقاطك: "+totalPoints; $("passArea").classList.toggle("hidden",!passed);$("retryArea").classList.toggle("hidden",passed);if(passed)initScratch();show("result")}
+$("retry").onclick=()=>startLesson(activeLesson);
+$("backHome").onclick=()=>{show("home");refreshHome()};
+function refreshHome(){let d=load();if(d.name){name=d.name;$("hello").textContent="أهلًا يا "+name+"!";$("student").value=name}const completed=d.completed||[];const next=routeLessons.find(x=>!completed.includes(x[0]));const pct=Math.round(completed.length/routeLessons.length*100);$("homeProgress").style.width=pct+"%";$("doneNote").textContent=`أنجزت ${completed.length} من ${routeLessons.length} محطة.`;const path=$("lessonPath");path.innerHTML="";routeLessons.forEach((item,i)=>{const [no,title,subject]=item;const done=completed.includes(no),open=next&&next[0]===no;const el=document.createElement("div");el.className="pathItem "+(done?"done":open?"current":"locked");const num=document.createElement("span");num.className="num";num.textContent=done?"✓":String(i+1);const info=document.createElement("div");info.innerHTML=`<strong>${title}</strong><div class="meta">الحصة ${no} • ${subject}</div>`;el.append(num,info);if(lessons.some(l=>l.no===no)){const b=document.createElement("button");b.textContent=done?"مراجعة الاختبار":open?"ابدأ الاختبار":"مغلق";b.disabled=!done&&!open;b.onclick=()=>startLesson(no);el.append(b)}else{const b=document.createElement("button");b.textContent="قريبًا";b.disabled=true;el.append(b)}path.append(el)})}
+function initScratch(){
+ prize=prizes[Math.floor(Math.random()*prizes.length)];
+ $("prize").textContent=prize;
+ revealed=true;
+ $("share").disabled=false;
+ $("share").textContent="شارك على مجموعتك على تليجرام";
 }
-$("saveName").addEventListener("click",()=>{
-  state.name=$("studentName").value.trim();
-  localStorage.setItem(KEY,JSON.stringify(state));
-  $("studentName").value=state.name;
-  $("saveName").textContent="تم الحفظ";
-  setTimeout(()=>$("saveName").textContent="حفظ الاسم",1300);
-});
-$("studentName").addEventListener("keydown",e=>{if(e.key==="Enter")$("saveName").click()});
-render();
-</script>
-</body>
-</html>
+$("share").onclick=()=>{
+const message=`إنجاز الطالب في رواق مكين 🏆
+اسم الطالب: ${name}
+اسم الدرس: ${lessons.find(x=>x.no===activeLesson).title}
+المكافأة: ${prize}
+إجمالي النقاط: ${totalPoints} نقطة`;
+const shareUrl=`https://t.me/share/url?url=${encodeURIComponent(window.location.href)}&text=${encodeURIComponent(message)}`;
+window.location.href=shareUrl;
+};
+let saved=load();if(saved.name){name=saved.name;updatePointsBoard();$("student").value=name;refreshHome();show("home")}
+</script></body></html>
