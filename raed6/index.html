@@ -113,7 +113,7 @@ let name="",idx=0,score=0,chosen=null,prize="",revealed=false,quizStartedAt=0,qu
 const $=id=>document.getElementById(id);
 function show(id){["welcome","home","quiz","result"].forEach(x=>$(x).classList.toggle("hidden",x!==id))}
 function load(){try{return JSON.parse(localStorage.getItem("tagamo3Raed6")||"{}")}catch(e){return {}}}
-function save(data){localStorage.setItem("tagamo3Raed",JSON.stringify(data))}
+function save(data){localStorage.setItem("tagamo3Raed6",JSON.stringify(data))}
 function enter(){name=$("student").value.trim();if(!name){$("student").focus();return}save({...load(),name});updatePointsBoard();$("hello").textContent="أهلًا يا "+name+"!";refreshHome();show("home")}
 $("start").onclick=enter;
 $("student").addEventListener("keydown",e=>{if(e.key==="Enter")enter()});
