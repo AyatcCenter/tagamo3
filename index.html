@@ -114,7 +114,7 @@ const $=id=>document.getElementById(id);
 function show(id){["welcome","home","quiz","result"].forEach(x=>$(x).classList.toggle("hidden",x!==id))}
 function load(){try{return JSON.parse(localStorage.getItem("tagamo3Raed")||"{}")}catch(e){return {}}}
 function save(data){localStorage.setItem("tagamo3Raed",JSON.stringify(data))}
-function enter(){name=$("student").value.trim();if(!name){$("student").focus();return}save({...load(),name});updatePointsBoard();$("hello").textContent="أهلًا يا "+name+"!";show("home")}
+function enter(){name=$("student").value.trim();if(!name){$("student").focus();return}save({...load(),name});updatePointsBoard();$("hello").textContent="أهلًا يا "+name+"!";refreshHome();show("home")}
 $("start").onclick=enter;
 $("student").addEventListener("keydown",e=>{if(e.key==="Enter")enter()});
 function startLesson(no){const l=lessons.find(x=>x&&Number(x.no)===Number(no));if(!l){console.error("Lesson not found:",no);return;}activeLesson=no;questions=l.questions;idx=0;score=0;quizStartedAt=Date.now();elapsedSeconds=0;clearInterval(quizTimerInterval);updateQuizTimer();quizTimerInterval=setInterval(updateQuizTimer,1000);$("quizTitle").textContent=l.title;renderQ();show("quiz")}
